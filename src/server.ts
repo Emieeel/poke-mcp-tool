@@ -48,7 +48,7 @@ const ITEM_CATEGORIES = ['Hold Item', 'Mega Stone', 'Berry', 'Miscellaneous'] as
  * regulation is named, so nothing goes stale. Earlier regulations stay queryable by passing
  * their id explicitly.
  */
-const CURRENT_REGULATION = 'm-c';
+const CURRENT_REGULATION = 'm-d';
 const CURRENT_REGULATION_LABEL = CURRENT_REGULATION.toUpperCase();
 
 // ---- helpers ---------------------------------------------------------------

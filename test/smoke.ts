@@ -6,7 +6,7 @@
  * This mounts the actual server (createServer()) on an in-memory transport and calls each
  * tool exactly as a Claude client would, then asserts the results match the spec's
  * definition of done. Run after `npm run scrape -- <current-reg>` so the regulation tools have
- * data. m-c is the current regulation; the m-b assertions below deliberately stay on m-b, since
+ * data. m-d is the current regulation; the m-b and m-c assertions below deliberately stay on m-b, since
  * an expired regulation's file is frozen and still exercises the per-regulation exclusion path.
  */
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
@@ -248,11 +248,22 @@ async function main() {
     // A species outside the Champions roster is an error, not a silent mainline calc.
     const outsider = await client.callTool({
       name: 'calculate_damage',
-      arguments: { attacker: { name: 'Dondozo' }, defender: { name: 'Garchomp' }, move: 'Wave Crash' },
+      arguments: { attacker: { name: 'Iron Hands' }, defender: { name: 'Garchomp' }, move: 'Drain Punch' },
     }) as any;
     check('non-Champions species is rejected',
       outsider.isError === true && /not in the Pokémon Champions Pokédex/.test(outsider.content?.[0]?.text ?? ''),
       outsider.content?.[0]?.text);
+
+    // Moves the engine's Champions generation lacks (M-D signatures) calc from Scarlet/Violet
+    // mechanics plus Champions numbers, instead of crashing inside the engine.
+    const storm = await callJson(client, 'calculate_damage', { attacker: { name: 'Heatran' }, defender: { name: 'Garchomp' }, move: 'Magma Storm' });
+    check('Magma Storm (not in engine) calcs with a fallback note',
+      storm.parsed.damageRange?.max > 0 && storm.parsed.notes.some((n: string) => /Scarlet\/Violet mechanics/.test(n)), storm.parsed.damageRange);
+    // Crush Grip is 0 BP in the S/V data; the engine's by-name formula must still run (120 at full HP).
+    const grip = await callJson(client, 'calculate_damage', { attacker: { name: 'Regigigas' }, defender: { name: 'Garchomp' }, move: 'Crush Grip' });
+    check('Crush Grip (variable power, not in engine) deals damage', grip.parsed.damageRange?.max > 0, grip.parsed.damageRange);
+    const typo = await client.callTool({ name: 'calculate_damage', arguments: { attacker: { name: 'Heatran' }, defender: { name: 'Garchomp' }, move: 'Magma Stormm' } }) as any;
+    check('unknown move is a clear error', typo.isError === true && /not a move in Pokémon Champions/.test(typo.content?.[0]?.text ?? ''), typo.content?.[0]?.text);
   }
 
   // 1c. Parity with the canonical CHAMP calculator for Champions-original abilities (Mega Sol,
@@ -513,6 +524,9 @@ async function main() {
     const newMon = await callJson(client, 'check_legality', { regulation: 'm-c', pokemon: 'Rillaboom' });
     const newMonOld = await callJson(client, 'check_legality', { regulation: 'm-b', pokemon: 'Rillaboom' });
     check('Rillaboom is legal in m-c but not m-b', newMon.parsed.pokemonLegal === true && newMonOld.parsed.pokemonLegal === false, { mc: newMon.parsed.pokemonLegal, mb: newMonOld.parsed.pokemonLegal });
+    const tran = await callJson(client, 'check_legality', { regulation: 'm-d', pokemon: 'Mega Heatran' });
+    const tranOld = await callJson(client, 'check_legality', { regulation: 'm-c', pokemon: 'Heatran' });
+    check('Mega Heatran is legal in m-d, Heatran not in m-c', tran.parsed.pokemonLegal === true && tranOld.parsed.pokemonLegal === false, { md: tran.parsed.pokemonLegal, mc: tranOld.parsed.pokemonLegal });
     // Apostrophe/period slugs (farfetch'd, mr.mime) were once dropped by the roster scraper.
     const punct = await callJson(client, 'check_legality', { regulation: 'm-c', pokemon: "Farfetch'd" });
     check('"Farfetch\'d" is legal in m-c (punctuated slug)', punct.parsed.pokemonLegal === true, { legal: punct.parsed.pokemonLegal });
@@ -574,8 +588,11 @@ async function main() {
     check('default list excludes non-held items', all.parsed.items.every((i: any) => i.held === true), { count: all.parsed.count });
     const misc = await callJson(client, 'list_items', { includeNonHeld: true, nameContains: 'ticket' });
     check('includeNonHeld surfaces tickets', misc.parsed.count > 0 && misc.parsed.items.some((i: any) => i.held === false), { count: misc.parsed.count });
-    const reg = await callJson(client, 'list_items', { category: 'Hold Item', regulation: 'm-c' });
-    check('regulation marks Hold Items legal in m-c', reg.parsed.items.length > 0 && reg.parsed.items.every((i: any) => i.regulationLegal === true), { sample: reg.parsed.items.slice(0, 2) });
+    const reg = await callJson(client, 'list_items', { category: 'Hold Item', regulation: 'm-d' });
+    check('regulation marks Hold Items legal in m-d', reg.parsed.items.length > 0 && reg.parsed.items.every((i: any) => i.regulationLegal === true), { sample: reg.parsed.items.slice(0, 2) });
+    // The catalog shows today's game, so items M-D added (Assault Vest) are not legal in frozen M-C.
+    const older = await callJson(client, 'list_items', { category: 'Hold Item', regulation: 'm-c', nameContains: 'assault' });
+    check('Assault Vest is legal in m-d but not m-c', older.parsed.items[0]?.regulationLegal === false, { sample: older.parsed.items[0] });
   }
 
   // 8. find_pokemon_by_move — legal learners of a move in the default (current) regulation.
@@ -583,7 +600,7 @@ async function main() {
   {
     const fo = await callJson(client, 'find_pokemon_by_move', { move: 'Fake Out' });
     check('Fake Out is learnable in the defaulted regulation', fo.parsed.learnable === true && fo.parsed.count > 0, { count: fo.parsed.count });
-    check('defaulted regulation is the current one (m-c)', fo.parsed.regulation === 'm-c', { regulation: fo.parsed.regulation });
+    check('defaulted regulation is the current one (m-d)', fo.parsed.regulation === 'm-d', { regulation: fo.parsed.regulation });
     check('Fake Out learners include Incineroar', fo.parsed.pokemon.some((p: any) => p.name === 'Incineroar'), fo.parsed.pokemon.slice(0, 3));
     check('move metadata enriched (Normal/Physical)', fo.parsed.move.type === 'Normal' && fo.parsed.move.category === 'Physical', fo.parsed.move);
     // A move no legal Champions mon learns -> learnable false, empty list, no crash.
@@ -631,6 +648,9 @@ async function main() {
     check('Snipe Shot: description has the crit boost; no contact flag',
       /Critical-Hit Ratio Boost/.test(snipe.description) && !snipe.flags.includes('contact'), { description: snipe.description, flags: snipe.flags });
     check('Snipe Shot: change from S/V listed', (snipe.changesFromScarletViolet ?? []).includes('Base power 80 -> 85'), snipe.changesFromScarletViolet);
+    const mist = (await callJson(client, 'get_move', { name: 'Mist Ball' })).parsed;
+    check('Mist Ball (not in engine): Champions numbers, S/V bullet flag',
+      mist.source === 'champions-moves' && mist.type === 'Psychic' && mist.flags.includes('bullet'), { source: mist.source, flags: mist.flags });
     const moon = (await callJson(client, 'get_move', { name: 'Moonblast' })).parsed;
     check('Moonblast: 10% Sp. Atk drop in Champions (was 30%)',
       /10% chance/.test(moon.description) && (moon.changesFromScarletViolet ?? []).includes('Effect chance 30% -> 10%'), moon);
@@ -666,6 +686,13 @@ async function main() {
       'Mega Skarmory': 'engine ability', 'Mega Hawlucha': 'engine ability',
       // Named differently in the engine (Floette-Eternal, Aegislash-Shield, Meowstic-M-Mega).
       Floette: 'not in engine', Aegislash: 'not in engine', 'Mega Meowstic': 'not in engine',
+      // Added in M-D, after @smogon/calc 0.12; calcs use the Champions dex's stats and typing.
+      ...Object.fromEntries([
+        'Grumpig', 'Flygon', 'Zangoose', 'Seviper', 'Kecleon', 'Regirock', 'Regice', 'Registeel',
+        'Latias', 'Mega Latias', 'Latios', 'Mega Latios', 'Porygon-Z', 'Heatran', 'Mega Heatran',
+        'Regigigas', 'Cryogonal', 'Cobalion', 'Terrakion', 'Virizion', 'Regieleki', 'Regidrago',
+        'Grafaiai', 'Flamigo', 'Dondozo', 'Tatsugiri', 'Mega Tatsugiri',
+      ].map((n) => [n, 'not in engine'])),
     };
     const species: Record<string, string> = {};
     const dex = readData('champions-dex.json').pokemon;
@@ -689,6 +716,11 @@ async function main() {
     const KNOWN_MOVES: Record<string, string> = {
       Growth: 'Champions made it Grass-type; the engine still has Normal',
       Pound: "missing from the engine's Champions move list",
+      // Signature moves of the M-D additions, after @smogon/calc 0.12; calcs borrow Scarlet/Violet.
+      ...Object.fromEntries([
+        'Conversion', 'Conversion 2', 'Crush Grip', 'Doodle', 'Dragon Energy', 'Luster Purge',
+        'Magma Storm', 'Mist Ball', 'Order Up', 'Thunder Cage',
+      ].map((n) => [n, 'not in engine'])),
     };
     const moves: Record<string, string> = {};
     for (const m of Object.values<any>(readData('champions-moves.json').moves)) {
@@ -740,6 +772,9 @@ async function main() {
       water.pokemon.some((p: any) => p.name === 'Rotom-Wash') && !water.pokemon.some((p: any) => p.name === 'Rotom'), water.count);
     const megas = (await callJson(client, 'list_legal_pokemon', { nameContains: 'mega' })).parsed;
     check('list_legal_pokemon lists Megas as their own entries', megas.pokemon.some((p: any) => p.name === 'Mega Charizard Y' && p.baseSpecies === 'Charizard'), megas.count);
+    // Serebii repeats Mega Tatsugiri once per colour (Curly/Droopy/Stretchy); the dex keeps one.
+    check('Mega Tatsugiri is listed once', megas.pokemon.filter((p: any) => p.name === 'Mega Tatsugiri').length === 1,
+      megas.pokemon.filter((p: any) => p.name === 'Mega Tatsugiri').length);
     const calc = (await callJson(client, 'calculate_damage', {
       attacker: { name: 'Garchomp', nature: 'Adamant', statPoints: { atk: 32 } },
       defender: { name: 'Rotom-Wash' },

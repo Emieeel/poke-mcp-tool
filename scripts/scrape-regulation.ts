@@ -192,6 +192,7 @@ const KNOWN_EXCLUSIONS: Record<string, { name: string; notes: string }[]> = {
     { name: 'Mega Lucario Z', notes: 'Excluded Mega form (base Lucario is legal). Source: Game8.' },
   ],
   // 'm-c': none — M-C newly enabled Mega Garchomp Z, Mega Lucario Z and Mega Absol Z.
+  // 'm-d': none — it adds 28 entries (24 species, 4 Megas) and excludes no forms.
 };
 
 function toISODate(human: string): string | undefined {

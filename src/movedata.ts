@@ -7,7 +7,7 @@
  * come from @smogon/calc's Champions data, which is the more accurate source for those.
  */
 import { toID } from '@smogon/calc';
-import { gen } from './calc.js';
+import { engineMove } from './calc.js';
 import { dataSource } from './datasource.js';
 
 type Category = 'Physical' | 'Special' | 'Status';
@@ -67,7 +67,8 @@ const STATUS_WORDS: Record<string, RegExp> = {
 
 /** One move, as it works in Champions; falls back to the engine's numbers alone. */
 export function getMoveInfo(name: string): MoveInfo | null {
-  const engine = gen().moves.get(toID(name)) as any;
+  const known = engineMove(name);
+  const engine = known?.move;
   const engineFacts = {
     target: engine?.target ?? '',
     flags: Object.entries(engine?.flags ?? {}).filter(([, on]) => on).map(([flag]) => flag),
@@ -101,7 +102,8 @@ export function getMoveInfo(name: string): MoveInfo | null {
       source: 'champions-moves',
     };
   }
-  if (!engine?.name) return null;
+  // Only the Champions move list and the engine's Champions generation define what exists here.
+  if (!engine?.name || known?.fromScarletViolet) return null;
   return {
     name: engine.name,
     type: engine.type,

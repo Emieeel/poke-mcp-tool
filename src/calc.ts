@@ -29,6 +29,7 @@ import { getPokemonInfo, cleanAbilityName } from './dex.js';
 import { nameKey } from './names.js';
 import { typeDefenseAbility, DEFENSE_NOTES_ONLY } from './abilities.js';
 import { resolveBasePower } from './moves.js';
+import { championsMoveNumbers } from './movedata.js';
 
 // `Generation` isn't re-exported at the package root, so derive it from Generations.get.
 type Generation = ReturnType<typeof Generations.get>;
@@ -37,6 +38,18 @@ type Generation = ReturnType<typeof Generations.get>;
 export const CHAMPIONS_GEN = 0;
 export function gen(): Generation {
   return Generations.get(CHAMPIONS_GEN);
+}
+
+/**
+ * The engine's entry for a move. Moves the Champions generation doesn't carry yet (0.12 predates
+ * Regulation M-D's Magma Storm, Order Up, Crush Grip, ...) fall back to the Scarlet/Violet entry,
+ * which still knows the move's flags, target and secondary effects.
+ */
+export function engineMove(name: string): { move: any; fromScarletViolet: boolean } | undefined {
+  const champions = gen().moves.get(toID(name));
+  if (champions) return { move: champions, fromScarletViolet: false };
+  const sv = Generations.get(9).moves.get(toID(name));
+  return sv ? { move: sv, fromScarletViolet: true } : undefined;
 }
 
 const STATUSES = ['slp', 'psn', 'brn', 'frz', 'par', 'tox'] as const;
@@ -363,7 +376,23 @@ export function calculateDamage(args: {
   // Battle-history base power (Rage Fist, Last Respects, basePowerOverride). IMPORTANT:
   // calculate() clones the move, and clone() rebuilds it from its name + `overrides` ONLY, so a
   // post-construction `move.bp =` would be discarded — the BP must go in through `overrides`.
-  const probe = new Move(g, args.move);
+  const known = engineMove(args.move);
+  if (!known) throw new Error(`"${args.move}" is not a move in Pokémon Champions.`);
+
+  // A move the engine's Champions generation lacks: build it from the Scarlet/Violet entry
+  // (flags, target, secondaries) with Champions' type, category and power on top. Variable-power
+  // moves still get the engine's formula, which it picks by name (Crush Grip, Dragon Energy); the
+  // power has to be nonzero all the same, since a 0 BP move is skipped as a no-damage move.
+  let fallback: Record<string, unknown> = {};
+  if (known.fromScarletViolet) {
+    const sv = known.move;
+    const champ = championsMoveNumbers(sv.name);
+    fallback = { ...sv };
+    if (champ) Object.assign(fallback, { type: champ.type, category: champ.category, ...(champ.basePower ? { basePower: champ.basePower } : {}) });
+    notes.push(`${sv.name} isn't in the engine's Champions move list yet; calculated from its Scarlet/Violet mechanics with Champions' type, category and power.`);
+  }
+
+  const probe = new Move(g, args.move, { overrides: fallback as any });
   const bpResolved = resolveBasePower(probe.name, args.moveContext);
   if (bpResolved) notes.push(bpResolved.note);
 
@@ -371,7 +400,7 @@ export function calculateDamage(args: {
   // engine applies the full crit package: x1.5 (x2.25 with Sniper), ignoring the defender's
   // positive defensive boosts, the attacker's negative offensive boosts, and screens.
   const move = new Move(g, args.move, {
-    ...(bpResolved ? { overrides: { basePower: bpResolved.bp } as any } : {}),
+    overrides: { ...fallback, ...(bpResolved ? { basePower: bpResolved.bp } : {}) } as any,
     isCrit: Boolean(args.isCrit),
   });
 

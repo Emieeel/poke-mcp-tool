@@ -2,1178 +2,1227 @@
   "meta": {
     "game": "Pokémon Champions",
     "source": "https://www.serebii.net/pokemonchampions/items.shtml",
-    "scrapedAt": "2026-09-09T13:02:42.619Z",
-    "count": 200,
-    "heldCount": 166,
+    "scrapedAt": "2026-12-02T17:36:42.326Z",
+    "count": 209,
+    "heldCount": 173,
     "byCategory": {
-      "Hold Item": 57,
+      "Hold Item": 64,
       "Mega Stone": 81,
       "Berry": 28,
-      "Miscellaneous": 34
+      "Miscellaneous": 36
     },
-    "note": "Champions held-item catalog scraped from Serebii. Hold Items, Mega Stones, and Berries are items a Pokémon can hold in battle (held=true); Miscellaneous tickets are not held (held=false). @smogon/calc bundles mainline items with no Champions effect/location text, which is why we source this ourselves."
+    "note": "Champions held-item catalog scraped from Serebii. Hold Items, Mega Stones, and Berries are items a Pokémon can hold in battle (held=true); Miscellaneous tickets are not held (held=false). @smogon/calc's item data has no effect/location text, which is why we source this ourselves."
   },
   "items": {
     "air balloon": {
       "name": "Air Balloon",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This balloon makes the holder float in the air. If the holder is hit with an attack, the balloon will burst.",
+      "effect": "Causes the holder to float off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. Disappears for the duration of the battle if the holder takes damage from a move.",
       "location": "Shop, 1000 VP"
+    },
+    "assault vest": {
+      "name": "Assault Vest",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Boosts the holder's Sp. Def stat by 50%. However, the holder also becomes unable to use status moves.",
+      "location": "Shop??? VP"
     },
     "big root": {
       "name": "Big Root",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This root boosts the amount of HP the holder restores to itself when it uses HP-stealing moves.",
+      "effect": "Boosts the amount of HP restored through HP-absorbing moves by 30%. HP restored by moves such as Ingrain and Strength Sap will also be boosted by 30%.",
       "location": "Shop, 700 VP"
     },
     "binding band": {
       "name": "Binding Band",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This band boosts the power of binding moves used by the holder.",
+      "effect": "Increases the damage dealt to targets that have the Bound status. Targets will take damage equal to 1/6 of their max HP instead of 1/8 of their max HP.",
       "location": "Shop, 700 VP"
     },
     "black belt": {
       "name": "Black Belt",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This belt helps with focus and boosts the power of the holder's Fighting-type moves.",
+      "effect": "Boosts the power of the holder's Fighting-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "black glasses": {
       "name": "Black Glasses",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a pair of shady- looking glasses that boost the power of the holder's Dark-type moves.",
+      "effect": "Boosts the power of the holder's Dark-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "bright powder": {
       "name": "Bright Powder",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This glittery powder casts a tricky glare that lowers the accuracy of opposing Pokémon's moves.",
+      "effect": "Lowers the accuracy of moves used by opponents against the holder by 10%.",
       "location": "Beginning"
     },
     "charcoal": {
       "name": "Charcoal",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a combustible fuel that boosts the power of the holder's Fire-type moves.",
+      "effect": "Boosts the power of the holder's Fire-type moves by 20%.",
       "location": "Shop, 700 VP"
+    },
+    "choice band": {
+      "name": "Choice Band",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Boosts the holder's Attack stat by 50%. However, once the holder uses a move, it becomes unable to use any other move but that one until it switches out of battle.",
+      "location": "Shop??? VP"
     },
     "choice scarf": {
       "name": "Choice Scarf",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This curious scarf boosts the holder's Speed stat but only allows the use of a single move.",
+      "effect": "Boosts the holder's Speed stat by 50%. However, once the holder uses a move, it becomes unable to use any other move but that one until it switches out of battle.",
       "location": "Beginning"
+    },
+    "choice specs": {
+      "name": "Choice Specs",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Boosts the holder's Sp. Atk stat by 50%. However, once the holder uses a move, it becomes unable to use any other move but that one until it switches out of battle.",
+      "location": "Shop??? VP"
     },
     "damp rock": {
       "name": "Damp Rock",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder changes the weather to rain, the rain will persist for longer than usual.",
+      "effect": "When the holder summons rain with its moves or Ability, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 700 VP"
     },
     "dragon fang": {
       "name": "Dragon Fang",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This hard, sharp fang boosts the power of the holder's Dragon-type moves.",
+      "effect": "Boosts the power of the holder's Dragon-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "eject button": {
       "name": "Eject Button",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the holder is damaged by an attack, it will be switched out of battle to be replaced by another Pokémon on your team.",
+      "effect": "Switches the holder out of battle when the holder takes damage from a move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 700 VP"
     },
     "electric seed": {
       "name": "Electric Seed",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the terrain becomes Electric Terrain, the holder will use this seed to boost its own Defense stat.",
+      "effect": "Boosts the holder's Defense stat by 1 stage on Electric Terrain. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 700 VP"
     },
     "expert belt": {
       "name": "Expert Belt",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a well-worn belt that slightly boosts the power of the holder's supereffective moves.",
+      "effect": "Boosts the power of the holder's supereffective moves by 20%.",
       "location": "Shop, 1000 VP"
     },
     "fairy feather": {
       "name": "Fairy Feather",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This feather, which gleams faintly when hit by light, boosts the power of the holder's Fairy-type moves.",
+      "effect": "Boosts the power of the holder's Fairy-type moves by 20%.",
       "location": "Shop, 700 VP"
+    },
+    "flame orb": {
+      "name": "Flame Orb",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Burns the holder at the end of the turn.",
+      "location": "Shop??? VP"
     },
     "focus band": {
       "name": "Focus Band",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder is hit with a move that should knock it out, it may be able to endure with 1 HP.",
+      "effect": "If the holder takes damage from a move that would knock it out, there's a 10% chance the holder will endure the hit with 1 HP.",
       "location": "Beginning"
     },
     "focus sash": {
       "name": "Focus Sash",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the holder has full HP and it is hit with a move that should knock it out, it will endure with 1 HP—but only once.",
+      "effect": "If the holder has full HP and takes damage from a move that would knock it out in one hit, it will endure the hit with 1 HP. Disappears for the duration of the battle after a single use.",
       "location": "Beginning"
     },
     "grassy seed": {
       "name": "Grassy Seed",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the terrain becomes Grassy Terrain, the holder will use this seed to boost its own Defense stat.",
+      "effect": "Boosts the holder's Defense stat by 1 stage on Grassy Terrain. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 700 VP"
     },
     "hard stone": {
       "name": "Hard Stone",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a durable stone that boosts the power of the holder's Rock-type moves.",
+      "effect": "Boosts the power of the holder's Rock-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "heat rock": {
       "name": "Heat Rock",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder changes the weather to harsh sunlight, the sunlight will persist for longer than usual.",
+      "effect": "When the holder summons harsh sunlight with its moves or Ability, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 700 VP"
     },
     "icy rock": {
       "name": "Icy Rock",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder changes the weather to snow, the snow will persist for longer than usual.",
+      "effect": "When the holder summons snow with its moves or Ability, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 700 VP"
     },
     "iron ball": {
       "name": "Iron Ball",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It lowers the holder's Speed stat and makes the holder vulnerable to Ground- type moves even if it is a Flying type or is levitating.",
+      "effect": "Halves the holder's Speed stat. If the holder is off the ground, it will be grounded, meaning it can be affected by Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.",
       "location": "Shop, 1000 VP"
     },
     "king's rock": {
       "name": "King's Rock",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It may cause the target to flinch whenever the holder successfully inflicts damage on them with an attack.",
+      "effect": "When the holder deals damage with its moves, there is a 10% chance that targets will flinch.",
       "location": "Beginning"
     },
     "leek": {
       "name": "Leek",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by Farfetch'd or Sirfetch'd. This very long and stiff stalk of leek boosts the critical-hit ratio of their moves.",
+      "effect": "When held by a Farfetch'd or Sirfetch'd, gives the holder a 2-stage Critical-Hit Ratio Boost.",
       "location": "Shop, 700 VP"
     },
     "leftovers": {
       "name": "Leftovers",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It slowly but steadily restores the holder's HP.",
+      "effect": "Restores 1/16 of the holder's max HP at the end of every turn.",
       "location": "Beginning"
     },
     "life orb": {
       "name": "Life Orb",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It boosts the power of the holder's moves, but the holder also loses a small amount of HP upon landing an attack.",
+      "effect": "Boosts the power of the holder's moves by 30%. However, the holder also loses 1/10 of its max HP each time it successfully lands an attack.",
       "location": "Shop, 1000 VP"
     },
     "light ball": {
       "name": "Light Ball",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by Pikachu. It's a mysterious orb that boosts Pikachu's Attack and Sp. Atk stats.",
+      "effect": "When held by a Pikachu, doubles the holder's Attack and Sp. Atk.",
       "location": "Shop, 1000 VP"
     },
     "light clay": {
       "name": "Light Clay",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder uses protective moves like Light Screen or Reflect, their effects will last longer than usual.",
+      "effect": "When the holder uses Light Screen, Reflect, or Aurora Veil, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 1000 VP"
     },
     "magnet": {
       "name": "Magnet",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a powerful magnet that boosts the power of the holder's Electric-type moves.",
+      "effect": "Boosts the power of the holder's Electric-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "mental herb": {
       "name": "Mental Herb",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. The holder will be able to shake off move-binding effects to move freely— but only once.",
+      "effect": "Cures the holder of the Infatuated, Taunted, Unable to Repeat, Move Disabled, Healing Prevented, and Encore statuses. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 1000 VP"
     },
     "metal coat": {
       "name": "Metal Coat",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a special metallic coating that boosts the power of the holder's Steel-type moves.",
+      "effect": "Boosts the power of the holder's Steel-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "metronome": {
       "name": "Metronome",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It boosts the power of a move that's used repeatedly. Once the chain is broken, the move's power returns to normal.",
+      "effect": "Boosts the power of a move that is used repeatedly. This boost will be 20% on the second usage, 40% on the third, and so on, up to a maximum boost of 100%. If the streak is broken, the move's power returns to its usual value.",
       "location": "Shop, 700 VP"
     },
     "miracle seed": {
       "name": "Miracle Seed",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a seed imbued with life force that boosts the power of the holder's Grass-type moves.",
+      "effect": "Boosts the power of the holder's Grass-type moves by 20%.",
       "location": "Shop, 700 VP"
+    },
+    "mirror herb": {
+      "name": "Mirror Herb",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "When an opponent's stats are boosted, this item allows the holder to boost its own stats in the exact same way. Disappears for the duration of the battle after a single use.",
+      "location": "Shop??? VP"
     },
     "misty seed": {
       "name": "Misty Seed",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the terrain becomes Misty Terrain, the holder will use this seed to boost its own Sp. Def stat.",
+      "effect": "Boosts the holder's Sp. Def stat by 1 stage on Misty Terrain. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 700 VP"
     },
     "muscle band": {
       "name": "Muscle Band",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This headband exudes strength, slightly boosting the power of the holder's physical moves.",
+      "effect": "Boosts the power of the holder's physical moves by 10%.",
       "location": "Shop, 700 VP"
     },
     "mystic water": {
       "name": "Mystic Water",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This teardrop-shaped gem boosts the power of the holder's Water-type moves.",
+      "effect": "Boosts the power of the holder's Water-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "never-melt ice": {
       "name": "Never-Melt Ice",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a heat-repelling piece of ice that boosts the power of the holder's Ice- type moves.",
+      "effect": "Boosts the power of the holder's Ice-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "normal gem": {
       "name": "Normal Gem",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This gem is imbued with the essence of normalcy and will boost the power of a Normal-type move—but only once.",
+      "effect": "Boosts the power of the holder's Normal-type moves by 30%. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 1000 VP"
     },
     "poison barb": {
       "name": "Poison Barb",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This small poisonous barb boosts the power of the holder's Poison-type moves.",
+      "effect": "Boosts the power of the holder's Poison-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "psychic seed": {
       "name": "Psychic Seed",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the terrain becomes Psychic Terrain, the holder will use this seed to boost its own Sp. Def stat.",
+      "effect": "Boosts the holder's Sp. Def stat by 1 stage on Psychic Terrain. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 700 VP"
     },
     "quick claw": {
       "name": "Quick Claw",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This light, sharp claw lets the holder occasionally unleash a move faster than it usually would.",
+      "effect": "Gives the holder's moves a 20% chance of going first among moves of the same priority.",
       "location": "Beginning"
     },
     "red card": {
       "name": "Red Card",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. If the holder is damaged by an attack, the mysterious power of this card can remove the attacker from the battle.",
+      "effect": "When the holder takes damage from a move, the attacker is forced to switch out of battle. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 1000 VP"
     },
     "rocky helmet": {
       "name": "Rocky Helmet",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This helmet damages any attacker that makes direct contact with the holder.",
+      "effect": "When the holder is hit by a contact move, the attacker takes damage equal to 1/6 of its max HP.",
       "location": "Shop, 1000 VP"
     },
     "scope lens": {
       "name": "Scope Lens",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a lens for scoping out weak points. It boosts the holder's critical-hit ratio.",
+      "effect": "Gives the holder a 1-stage Critical-Hit Ratio Boost.",
       "location": "Shop, 1000 VP"
     },
     "sharp beak": {
       "name": "Sharp Beak",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a long, sharp beak that boosts the power of the holder's Flying-type moves.",
+      "effect": "Boosts the power of the holder's Flying-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "shed shell": {
       "name": "Shed Shell",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. Hard and sturdy, this discarded carapace enables the holder to switch out of battle without fail.",
+      "effect": "Enables the holder to ignore any effects that would usually prevent it from switching out of battle and being replaced by another party Pokémon.",
       "location": "Shop, 700 VP"
     },
     "shell bell": {
       "name": "Shell Bell",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. The holder restores a little HP to itself every time it inflicts damage with an attack.",
+      "effect": "When the holder deals damage with its moves, its HP is restored by 1/8 of the damage dealt.",
       "location": "Shop, 700 VP"
     },
     "silk scarf": {
       "name": "Silk Scarf",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a sumptuous scarf that boosts the power of the holder's Normal-type moves.",
+      "effect": "Boosts the power of the holder's Normal-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "silver powder": {
       "name": "Silver Powder",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a shiny silver powder that boosts the power of the holder's Bug-type moves.",
+      "effect": "Boosts the power of the holder's Bug-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "smooth rock": {
       "name": "Smooth Rock",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder changes the weather to a sandstorm, the storm will persist for longer than usual.",
+      "effect": "When the holder summons a sandstorm with its moves or Ability, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 700 VP"
     },
     "soft sand": {
       "name": "Soft Sand",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This loose, silky sand boosts the power of the holder's Ground-type moves.",
+      "effect": "Boosts the power of the holder's Ground-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "spell tag": {
       "name": "Spell Tag",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a sinister, eerie tag that boosts the power of the holder's Ghost-type moves.",
+      "effect": "Boosts the power of the holder's Ghost-type moves by 20%.",
       "location": "Shop, 700 VP"
     },
     "terrain extender": {
       "name": "Terrain Extender",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It extends the duration of terrain caused by the holder's move or Ability.",
+      "effect": "When the holder creates terrain with its moves or Ability, the duration is extended by 3 turns. (Total duration: 8 turns)",
       "location": "Shop, 700 VP"
+    },
+    "toxic orb": {
+      "name": "Toxic Orb",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Badly poisons the holder at the end of the turn.",
+      "location": "Shop??? VP"
     },
     "twisted spoon": {
       "name": "Twisted Spoon",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This spoon is imbued with telekinetic energy and boosts the power of the holder's Psychic-type moves.",
+      "effect": "Boosts the power of the holder's Psychic-type moves by 20%.",
       "location": "Shop, 700 VP"
+    },
+    "weakness policy": {
+      "name": "Weakness Policy",
+      "category": "Hold Item",
+      "held": true,
+      "effect": "Boosts the holder's Attack and Sp. Atk stats by 2 stages when the holder is hit with a supereffective move. Disappears for the duration of the battle after a single use.",
+      "location": "Shop??? VP"
     },
     "white herb": {
       "name": "White Herb",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It will restore any lowered stat in battle—but only once.",
+      "effect": "Restores the holder's stats to their usual value when they are lowered. Disappears for the duration of the battle after a single use.",
       "location": "Beginning"
     },
     "wide lens": {
       "name": "Wide Lens",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. It's a magnifying lens that slightly boosts the accuracy of the holder's moves.",
+      "effect": "Boosts the accuracy of the holder's moves by 10%.",
       "location": "Shop, 700 VP"
     },
     "wise glasses": {
       "name": "Wise Glasses",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. This thick pair of glasses slightly boosts the power of the holder's special moves.",
+      "effect": "Boosts the power of the holder's special moves by 10%.",
       "location": "Shop, 700 VP"
     },
     "zoom lens": {
       "name": "Zoom Lens",
       "category": "Hold Item",
       "held": true,
-      "effect": "An item to be held by a Pokémon. When the holder acts after its target, its move will be more accurate than usual.",
+      "effect": "Boosts the accuracy of the holder's moves by 20% when the holder acts after the targets.",
       "location": "Shop, 700 VP"
     },
     "abomasite": {
       "name": "Abomasite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Abomasnow holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Abomasnow to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "absolite": {
       "name": "Absolite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Absol holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Absol to Mega Evolve into Mega Absol.",
       "location": "Shop, 2000 VP"
     },
     "absolite z": {
       "name": "Absolite Z",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Absol holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Absol to Mega Evolve into Mega Absol Z.",
       "location": "Shop, 2000 VP"
     },
     "aerodactylite": {
       "name": "Aerodactylite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Aerodactyl holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Aerodactyl to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "aggronite": {
       "name": "Aggronite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Aggron holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Aggron to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "alakazite": {
       "name": "Alakazite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Alakazam holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Alakazam to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "altarianite": {
       "name": "Altarianite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Altaria holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Altaria to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "ampharosite": {
       "name": "Ampharosite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Ampharos holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Ampharos to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "audinite": {
       "name": "Audinite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Audino holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Audino to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "banettite": {
       "name": "Banettite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Banette holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Banette to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "barbaracite": {
       "name": "Barbaracite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Barbaracle holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Barbaracle to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "baxcalibrite": {
       "name": "Baxcalibrite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Baxcalibur holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Baxcalibur to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "beedrillite": {
       "name": "Beedrillite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Beedrill holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Beedrill to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "blastoisinite": {
       "name": "Blastoisinite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Blastoise holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Blastoise to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "blazikenite": {
       "name": "Blazikenite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Blaziken holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Blaziken to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "cameruptite": {
       "name": "Cameruptite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Camerupt holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Camerupt to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "chandelurite": {
       "name": "Chandelurite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Chandelure holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chandelure to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "charizardite x": {
       "name": "Charizardite X",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Charizard holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Charizard to Mega Evolve into Mega Charizard X.",
       "location": "Shop, 2000 VP"
     },
     "charizardite y": {
       "name": "Charizardite Y",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Charizard holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Charizard to Mega Evolve into Mega Charizard Y.",
       "location": "Shop, 2000 VP"
     },
     "chesnaughtite": {
       "name": "Chesnaughtite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Chesnaught holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chesnaught to Mega Evolve.",
       "location": "Deposit a Chesnaught from Pokémon Legends: Z-AShop, 2000 VP"
     },
     "chimechite": {
       "name": "Chimechite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Chimecho holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chimecho to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "clefablite": {
       "name": "Clefablite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Clefable holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Clefable to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "crabominite": {
       "name": "Crabominite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Crabominable holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Crabominable to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "delphoxite": {
       "name": "Delphoxite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Delphox holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Delphox to Mega Evolve.",
       "location": "Deposit a Delphox from Pokémon Legends: Z-AShop, 2000 VP"
     },
     "dragalgite": {
       "name": "Dragalgite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Dragalge holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Dragalge to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "dragoninite": {
       "name": "Dragoninite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Dragonite holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Dragonite to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "drampanite": {
       "name": "Drampanite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Drampa holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Drampa to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "eelektrossite": {
       "name": "Eelektrossite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Eelektross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Eelektross to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "emboarite": {
       "name": "Emboarite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Emboar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Emboar to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "excadrite": {
       "name": "Excadrite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. An Excadrill holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Excadrill to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "falinksite": {
       "name": "Falinksite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Falinks holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Falinks to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "feraligite": {
       "name": "Feraligite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Feraligatr holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Feraligatr to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "floettite": {
       "name": "Floettite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A special Floette holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Eternal Flower Floette to Mega Evolve.",
       "location": "Deposit a Floette Eternal Flower from Pokémon Legends: Z-A"
     },
     "froslassite": {
       "name": "Froslassite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Froslass holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Froslass to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "galladite": {
       "name": "Galladite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Gallade holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gallade to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "garchompite": {
       "name": "Garchompite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Garchomp holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Garchomp to Mega Evolve into Mega Garchomp.",
       "location": "Mega Evolution Tutorial"
     },
     "garchompite z": {
       "name": "Garchompite Z",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Garchomp holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Garchomp to Mega Evolve into Mega Garchomp Z.",
       "location": "Shop, 2000 VP"
     },
     "gardevoirite": {
       "name": "Gardevoirite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Gardevoir holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gardevoir to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "gengarite": {
       "name": "Gengarite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Gengar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gengar to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "glalitite": {
       "name": "Glalitite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Glalie holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Glalie to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "glimmoranite": {
       "name": "Glimmoranite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Glimmora holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Glimmora to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "golisopite": {
       "name": "Golisopite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Golisopod holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Golisopod to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "golurkite": {
       "name": "Golurkite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Golurk holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Golurk to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "greninjite": {
       "name": "Greninjite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Greninja holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Greninja to Mega Evolve.",
       "location": "Deposit a Greninja from Pokémon Legends: Z-AShop, 2000 VP"
     },
     "gyaradosite": {
       "name": "Gyaradosite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Gyarados holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gyarados to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "hawluchanite": {
       "name": "Hawluchanite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Hawlucha holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Hawlucha to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "heracronite": {
       "name": "Heracronite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Heracross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Heracross to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "houndoominite": {
       "name": "Houndoominite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Houndoom holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Houndoom to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "kangaskhanite": {
       "name": "Kangaskhanite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Kangaskhan holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Kangaskhan to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "lopunnite": {
       "name": "Lopunnite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Lopunny holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lopunny to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "lucarionite": {
       "name": "Lucarionite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Lucario holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lucario to Mega Evolve into Mega Lucario.",
       "location": "Shop, 2000 VP"
     },
     "lucarionite z": {
       "name": "Lucarionite Z",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Lucario holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lucario to Mega Evolve into Mega Lucario Z.",
       "location": "Shop, 2000 VP"
     },
     "malamarite": {
       "name": "Malamarite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Malamar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Malamar to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "manectite": {
       "name": "Manectite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Manectric holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Manectric to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "mawilite": {
       "name": "Mawilite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Mawile holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Mawile to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "medichamite": {
       "name": "Medichamite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Medicham holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Medicham to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "meganiumite": {
       "name": "Meganiumite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Meganium holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Meganium to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "meowsticite": {
       "name": "Meowsticite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Meowstic holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Meowstic to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "metagrossite": {
       "name": "Metagrossite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Metagross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Metagross to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "pidgeotite": {
       "name": "Pidgeotite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Pidgeot holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pidgeot to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "pinsirite": {
       "name": "Pinsirite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Pinsir holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pinsir to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "pyroarite": {
       "name": "Pyroarite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Pyroar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pyroar to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "raichunite x": {
       "name": "Raichunite X",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Raichu to Mega Evolve into Mega Raichu X. It has no effect on Alolan Raichu.",
       "location": "Special Gift"
     },
     "raichunite y": {
       "name": "Raichunite Y",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Raichu to Mega Evolve into Mega Raichu Y. It has no effect on Alolan Raichu.",
       "location": "Special Gift"
     },
     "sablenite": {
       "name": "Sablenite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Sableye holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sableye to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "salamencite": {
       "name": "Salamencite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Salamence holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Salamence to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "sceptilite": {
       "name": "Sceptilite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Sceptile holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sceptile to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "scizorite": {
       "name": "Scizorite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Scizor holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scizor to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "scolipite": {
       "name": "Scolipite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Scolipede holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scolipede to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "scovillainite": {
       "name": "Scovillainite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Scovillain holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scovillain to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "scraftinite": {
       "name": "Scraftinite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Scrafty holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scrafty to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "sharpedonite": {
       "name": "Sharpedonite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Sharpedo holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sharpedo to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "skarmorite": {
       "name": "Skarmorite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Skarmory holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Skarmory to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "slowbronite": {
       "name": "Slowbronite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Slowbro holding this stone will be able to Mega Evolve during battle. It won't work for a Galarian Slowbro, however.",
+      "effect": "A held item that allows Slowbro to Mega Evolve. It has no effect on Galarian Slowbro.",
       "location": "Shop, 2000 VP"
     },
     "staraptite": {
       "name": "Staraptite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Staraptor holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Staraptor to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "starminite": {
       "name": "Starminite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Starmie holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Starmie to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "steelixite": {
       "name": "Steelixite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Steelix holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Steelix to Mega Evolve.",
       "location": "Mega Evolution Tutorial"
     },
     "swampertite": {
       "name": "Swampertite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Swampert holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Swampert to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "tyranitarite": {
       "name": "Tyranitarite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Tyranitar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Tyranitar to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "venusaurite": {
       "name": "Venusaurite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Venusaur holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Venusaur to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "victreebelite": {
       "name": "Victreebelite",
       "category": "Mega Stone",
       "held": true,
-      "effect": "One of a variety of mysterious Mega Stones. A Victreebel holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Victreebel to Mega Evolve.",
       "location": "Shop, 2000 VP"
     },
     "aspear berry": {
       "name": "Aspear Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to thaw itself after being frozen.",
+      "effect": "Cures being frozen. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "babiri berry": {
       "name": "Babiri Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Steel-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Steel-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "charti berry": {
       "name": "Charti Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Rock-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Rock-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "cheri berry": {
       "name": "Cheri Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to free itself from paralysis.",
+      "effect": "Cures being paralyzed. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "chesto berry": {
       "name": "Chesto Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to shake off its drowsiness.",
+      "effect": "Cures being asleep. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "chilan berry": {
       "name": "Chilan Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a Normal-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a Normal-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "chople berry": {
       "name": "Chople Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fighting-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fighting-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "coba berry": {
       "name": "Coba Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Flying-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Flying-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "colbur berry": {
       "name": "Colbur Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Dark-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Dark-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "haban berry": {
       "name": "Haban Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Dragon-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Dragon-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "kasib berry": {
       "name": "Kasib Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ghost-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ghost-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "kebia berry": {
       "name": "Kebia Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Poison-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Poison-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "leppa berry": {
       "name": "Leppa Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore 10 PP to a move.",
+      "effect": "Restores 10 PP to a move when its PP is fully depleted. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "lum berry": {
       "name": "Lum Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of any status condition it may have.",
+      "effect": "Cures any status condition or confusion. Disappears for the duration of the battle after a single use.",
       "location": "Beginning"
     },
     "occa berry": {
       "name": "Occa Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fire-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fire-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "oran berry": {
       "name": "Oran Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore 10 HP to itself.",
+      "effect": "Restores 10 HP to the holder when its HP drops to 1/2 or less of its max. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "passho berry": {
       "name": "Passho Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Water-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Water-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "payapa berry": {
       "name": "Payapa Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Psychic-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Psychic-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "pecha berry": {
       "name": "Pecha Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to lift the effects of being poisoned from itself.",
+      "effect": "Cures being poisoned or badly poisoned. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "persim berry": {
       "name": "Persim Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of confusion.",
+      "effect": "Cures being confused. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "rawst berry": {
       "name": "Rawst Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of a burn.",
+      "effect": "Cures being burned. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "rindo berry": {
       "name": "Rindo Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Grass-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Grass-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "roseli berry": {
       "name": "Roseli Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fairy-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fairy-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "shuca berry": {
       "name": "Shuca Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ground-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ground-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "sitrus berry": {
       "name": "Sitrus Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore a small amount of HP to itself.",
+      "effect": "Restores 1/4 of the holder's max HP when the holder's HP drops to 1/2 or less of its max. Disappears for the duration of the battle after a single use.",
       "location": "Beginning"
     },
     "tanga berry": {
       "name": "Tanga Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Bug-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Bug-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "wacan berry": {
       "name": "Wacan Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Electric-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Electric-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "yache berry": {
       "name": "Yache Berry",
       "category": "Berry",
       "held": true,
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ice-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ice-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop, 400 VP"
     },
     "2026 worlds commemorative roster ticket": {
@@ -1182,6 +1231,13 @@
       "held": false,
       "effect": "-",
       "location": ""
+    },
+    "adrenaline orb": {
+      "name": "Adrenaline Orb",
+      "category": "Miscellaneous",
+      "held": false,
+      "effect": "Boosts the holder's Speed stat by 1 stage when the holder is on the receiving end of Intimidate. Disappears for the duration of the battle after a single use.",
+      "location": "Shop??? VP"
     },
     "bug-type affinity ticket": {
       "name": "Bug-Type Affinity Ticket",
@@ -1378,6 +1434,13 @@
       "held": false,
       "effect": "A ticket that makes you more likely to meet Rock-type Pokémon in the next lineup.",
       "location": "Achievements"
+    },
+    "special pokemon guaranteed ticket": {
+      "name": "Special Pokemon Guaranteed Ticket",
+      "category": "Miscellaneous",
+      "held": false,
+      "effect": "A ticket that will let you meet special Pokémon in the next lineup.",
+      "location": "-"
     },
     "steel-type affinity ticket": {
       "name": "Steel-Type Affinity Ticket",

@@ -6,8 +6,8 @@
       "https://www.serebii.net/pokemonchampions/updatedattacks.shtml",
       "https://www.serebii.net/pokemonchampions/statusconditions.shtml"
     ],
-    "scrapedAt": "2026-10-27T18:42:15.320Z",
-    "count": 512
+    "scrapedAt": "2026-12-02T17:36:44.213Z",
+    "count": 522
   },
   "moves": {
     "Accelerock": {
@@ -712,6 +712,24 @@
       "accuracy": 100,
       "description": "Confuses the target."
     },
+    "Conversion": {
+      "name": "Conversion",
+      "type": "Normal",
+      "category": "Status",
+      "pp": 20,
+      "basePower": null,
+      "accuracy": null,
+      "description": "The user becomes the same type as the move at the top of the list of moves it knows."
+    },
+    "Conversion 2": {
+      "name": "Conversion 2",
+      "type": "Normal",
+      "category": "Status",
+      "pp": 20,
+      "basePower": null,
+      "accuracy": null,
+      "description": "Changes the user's type so that the type of move last used by the target will either be not very effective or have no effect on the user."
+    },
     "Copycat": {
       "name": "Copycat",
       "type": "Normal",
@@ -828,6 +846,15 @@
       "basePower": 75,
       "accuracy": 95,
       "description": "Has a 50% chance of lowering the target's Defense stat by 1 stage."
+    },
+    "Crush Grip": {
+      "name": "Crush Grip",
+      "type": "Normal",
+      "category": "Physical",
+      "pp": 8,
+      "basePower": 120,
+      "accuracy": 100,
+      "description": "The more HP the target has left, the greater this move's power (ranging between 1 and 120)."
     },
     "Curse": {
       "name": "Curse",
@@ -946,6 +973,15 @@
       "accuracy": 100,
       "description": "The user gains the Submerged status on the turn this move is used then attacks on the following turn."
     },
+    "Doodle": {
+      "name": "Doodle",
+      "type": "Normal",
+      "category": "Status",
+      "pp": 12,
+      "basePower": null,
+      "accuracy": 100,
+      "description": "The Abilities of the user and its ally become the same as the target's."
+    },
     "Double Hit": {
       "name": "Double Hit",
       "type": "Normal",
@@ -961,7 +997,7 @@
       "category": "Physical",
       "pp": 8,
       "basePower": 120,
-      "accuracy": null,
+      "accuracy": 100,
       "description": "The user loses the Electric type. This move fails unless it is used by an Electric type."
     },
     "Double Team": {
@@ -1026,6 +1062,15 @@
       "basePower": 50,
       "accuracy": 100,
       "description": "The user attacks twice in a row. If there are 2 opposing Pokémon each of them is attacked once."
+    },
+    "Dragon Energy": {
+      "name": "Dragon Energy",
+      "type": "Dragon",
+      "category": "Special",
+      "pp": 8,
+      "basePower": 150,
+      "accuracy": 100,
+      "description": "The less HP the user has left, the lower this move's power (ranging between 1 and 150)."
     },
     "Dragon Pulse": {
       "name": "Dragon Pulse",
@@ -1618,7 +1663,7 @@
       "category": "Special",
       "pp": 12,
       "basePower": 60,
-      "accuracy": 90,
+      "accuracy": 100,
       "description": "Always a critical hit."
     },
     "Future Sight": {
@@ -1797,7 +1842,7 @@
       "type": "Steel",
       "category": "Physical",
       "pp": 12,
-      "basePower": null,
+      "basePower": 100,
       "accuracy": 100,
       "description": "The more HP the target has left the greater this move's power (ranging between 1 and 100)."
     },
@@ -2359,6 +2404,15 @@
       "accuracy": 100,
       "description": "Lowers the target's Attack stat by 1 stage."
     },
+    "Luster Purge": {
+      "name": "Luster Purge",
+      "type": "Psychic",
+      "category": "Special",
+      "pp": 8,
+      "basePower": 95,
+      "accuracy": 100,
+      "description": "Has a 50% chance of lowering the target's Sp. Def stat by 1 stage."
+    },
     "Mach Punch": {
       "name": "Mach Punch",
       "type": "Fighting",
@@ -2385,6 +2439,15 @@
       "basePower": null,
       "accuracy": null,
       "description": "Gives the entire field the Magic Room status for 5 turns."
+    },
+    "Magma Storm": {
+      "name": "Magma Storm",
+      "type": "Fire",
+      "category": "Special",
+      "pp": 8,
+      "basePower": 100,
+      "accuracy": 75,
+      "description": "Gives the target the Bound status."
     },
     "Magnet Rise": {
       "name": "Magnet Rise",
@@ -2473,7 +2536,7 @@
       "category": "Status",
       "pp": 20,
       "basePower": null,
-      "accuracy": 85,
+      "accuracy": 100,
       "description": "Lowers the target's Sp. Def stat by 2 stages."
     },
     "Meteor Assault": {
@@ -2529,6 +2592,15 @@
       "basePower": null,
       "accuracy": 100,
       "description": "The user retaliates to deal double the damage it took from an opponent's special move during the turn this move is used."
+    },
+    "Mist Ball": {
+      "name": "Mist Ball",
+      "type": "Psychic",
+      "category": "Special",
+      "pp": 8,
+      "basePower": 95,
+      "accuracy": 100,
+      "description": "Has a 50% chance of lowering the target's Sp. Atk stat by 1 stage."
     },
     "Misty Explosion": {
       "name": "Misty Explosion",
@@ -2700,6 +2772,15 @@
       "basePower": null,
       "accuracy": 100,
       "description": "Gives the target the Octolocked and Can't Escape statuses."
+    },
+    "Order Up": {
+      "name": "Order Up",
+      "type": "Dragon",
+      "category": "Physical",
+      "pp": 12,
+      "basePower": 80,
+      "accuracy": 100,
+      "description": "Boosts the user's Attack, Defense, or Speed stat by 1 stage. Which stat is boosted depends on the form of the Tatsugiri in the user's mouth."
     },
     "Outrage": {
       "name": "Outrage",
@@ -3247,8 +3328,8 @@
       "category": "Physical",
       "pp": 12,
       "basePower": 75,
-      "accuracy": 90,
-      "description": "Has a 30% chance of making targets flinch."
+      "accuracy": 95,
+      "description": "Has a 20% chance of making targets flinch."
     },
     "Rock Tomb": {
       "name": "Rock Tomb",
@@ -3382,7 +3463,7 @@
       "category": "Status",
       "pp": 20,
       "basePower": null,
-      "accuracy": 85,
+      "accuracy": 100,
       "description": "Lowers the target's Defense stat by 2 stages."
     },
     "Seed Bomb": {
@@ -3805,7 +3886,7 @@
       "category": "Physical",
       "pp": 20,
       "basePower": 70,
-      "accuracy": 90,
+      "accuracy": 100,
       "description": "Has a 10% chance of boosting the user's Defense stat by 1 stage."
     },
     "Sticky Web": {
@@ -4167,6 +4248,15 @@
       "basePower": 110,
       "accuracy": 70,
       "description": "Has a 30% chance of paralyzing the target. This move never misses in rain and can hit a target that has the Sky-High status."
+    },
+    "Thunder Cage": {
+      "name": "Thunder Cage",
+      "type": "Electric",
+      "category": "Special",
+      "pp": 16,
+      "basePower": 80,
+      "accuracy": 90,
+      "description": "Gives the target the Bound status."
     },
     "Thunder Fang": {
       "name": "Thunder Fang",
@@ -4638,6 +4728,24 @@
         "effectChance": null
       }
     },
+    "Screech": {
+      "champions": {
+        "type": "Normal",
+        "category": "Status",
+        "pp": 20,
+        "basePower": null,
+        "accuracy": 100,
+        "effectChance": null
+      },
+      "scarletViolet": {
+        "type": "Normal",
+        "category": "Status",
+        "pp": 40,
+        "basePower": null,
+        "accuracy": 85,
+        "effectChance": null
+      }
+    },
     "Crabhammer": {
       "champions": {
         "type": "Water",
@@ -4654,6 +4762,24 @@
         "basePower": 100,
         "accuracy": 90,
         "effectChance": null
+      }
+    },
+    "Rock Slide": {
+      "champions": {
+        "type": "Rock",
+        "category": "Physical",
+        "pp": 12,
+        "basePower": 75,
+        "accuracy": 95,
+        "effectChance": 20
+      },
+      "scarletViolet": {
+        "type": "Rock",
+        "category": "Physical",
+        "pp": 10,
+        "basePower": 75,
+        "accuracy": 90,
+        "effectChance": 30
       }
     },
     "Slash": {
@@ -4692,6 +4818,42 @@
         "effectChance": null
       }
     },
+    "Steel Wing": {
+      "champions": {
+        "type": "Steel",
+        "category": "Physical",
+        "pp": 20,
+        "basePower": 70,
+        "accuracy": 100,
+        "effectChance": 10
+      },
+      "scarletViolet": {
+        "type": "Steel",
+        "category": "Physical",
+        "pp": 25,
+        "basePower": 70,
+        "accuracy": 90,
+        "effectChance": 10
+      }
+    },
+    "Metal Sound": {
+      "champions": {
+        "type": "Steel",
+        "category": "Status",
+        "pp": 20,
+        "basePower": null,
+        "accuracy": 100,
+        "effectChance": null
+      },
+      "scarletViolet": {
+        "type": "Steel",
+        "category": "Status",
+        "pp": 40,
+        "basePower": null,
+        "accuracy": 85,
+        "effectChance": null
+      }
+    },
     "Iron Head": {
       "champions": {
         "type": "Steel",
@@ -4708,6 +4870,42 @@
         "basePower": 80,
         "accuracy": 100,
         "effectChance": 30
+      }
+    },
+    "Crush Grip": {
+      "champions": {
+        "type": "Normal",
+        "category": "Physical",
+        "pp": 8,
+        "basePower": 120,
+        "accuracy": 100,
+        "effectChance": null
+      },
+      "scarletViolet": {
+        "type": "Normal",
+        "category": "Physical",
+        "pp": 5,
+        "basePower": null,
+        "accuracy": 100,
+        "effectChance": null
+      }
+    },
+    "Frost Breath": {
+      "champions": {
+        "type": "Ice",
+        "category": "Special",
+        "pp": 12,
+        "basePower": 60,
+        "accuracy": 100,
+        "effectChance": 100
+      },
+      "scarletViolet": {
+        "type": "Ice",
+        "category": "Special",
+        "pp": 10,
+        "basePower": 60,
+        "accuracy": 90,
+        "effectChance": 100
       }
     },
     "Night Daze": {
@@ -4998,24 +5196,6 @@
         "effectChance": 30
       }
     },
-    "Revival Blessing": {
-      "champions": {
-        "type": "Normal",
-        "category": "Status",
-        "pp": 1,
-        "basePower": null,
-        "accuracy": null,
-        "effectChance": null
-      },
-      "scarletViolet": {
-        "type": "Normal",
-        "category": "Status",
-        "pp": 1,
-        "basePower": null,
-        "accuracy": null,
-        "effectChance": null
-      }
-    },
     "Make It Rain": {
       "champions": {
         "type": "Steel",
@@ -5028,24 +5208,6 @@
       "scarletViolet": {
         "type": "Steel",
         "category": "Special",
-        "pp": 5,
-        "basePower": 120,
-        "accuracy": 100,
-        "effectChance": null
-      }
-    },
-    "Double Shock": {
-      "champions": {
-        "type": "Electric",
-        "category": "Physical",
-        "pp": 8,
-        "basePower": 120,
-        "accuracy": null,
-        "effectChance": null
-      },
-      "scarletViolet": {
-        "type": "Electric",
-        "category": "Physical",
         "pp": 5,
         "basePower": 120,
         "accuracy": 100,
@@ -5068,6 +5230,24 @@
         "basePower": 60,
         "accuracy": 85,
         "effectChance": 100
+      }
+    },
+    "Hard Press": {
+      "champions": {
+        "type": "Steel",
+        "category": "Physical",
+        "pp": 12,
+        "basePower": 100,
+        "accuracy": 100,
+        "effectChance": null
+      },
+      "scarletViolet": {
+        "type": "Steel",
+        "category": "Physical",
+        "pp": 10,
+        "basePower": null,
+        "accuracy": 100,
+        "effectChance": null
       }
     }
   },

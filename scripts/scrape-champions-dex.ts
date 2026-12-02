@@ -156,7 +156,15 @@ export function parsePokemonPage(html: string, slug: string, warnings: string[] 
         form.baseStats = extractStats($(tagged[j].el), $);
       }
     }
-    if (form.types.length || form.abilities.length || form.baseStats.hp) forms.push(form);
+    if (!form.types.length && !form.abilities.length && !form.baseStats.hp) continue;
+    // Serebii repeats a form once per cosmetic variant (Mega Tatsugiri: Curly, Droopy, Stretchy),
+    // all under one name. Keep one; a same-name form that differs is worth a look.
+    const twin = forms.find((f) => f.name === form.name);
+    if (twin) {
+      if (JSON.stringify(twin) !== JSON.stringify(form)) warnings.push(`${form.name}: repeated with different data; kept the first.`);
+      continue;
+    }
+    forms.push(form);
   }
 
   const sections = extractMoveSections($);

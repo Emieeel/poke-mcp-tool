@@ -3,8 +3,8 @@
     "game": "Pokémon Champions",
     "source": "https://www.serebii.net/pokedex-champions/",
     "newAbilitiesSource": "https://www.serebii.net/pokemonchampions/newabilities.shtml",
-    "scrapedAt": "2026-10-27T18:49:27.194Z",
-    "count": 215,
+    "scrapedAt": "2026-12-02T17:43:42.793Z",
+    "count": 228,
     "note": "Every ability a Champions Pokémon can have, with its Champions description (from the Pokédex pages) and whether it is new in Champions."
   },
   "abilities": {
@@ -15,6 +15,7 @@
       "pokemon": [
         "Mega Beedrill",
         "Mega Lucario",
+        "Porygon-Z",
         "Dragalge",
         "Basculegion",
         "Basculegion-F",
@@ -44,6 +45,7 @@
       "isNew": false,
       "pokemon": [
         "Starmie",
+        "Porygon-Z",
         "Watchog"
       ]
     },
@@ -102,6 +104,14 @@
       "pokemon": [
         "Perrserker",
         "Falinks"
+      ]
+    },
+    "Battle Bond": {
+      "name": "Battle Bond",
+      "effect": "When the user knocks out a target, its Attack, Sp. Attack and Speed stats are boosted by 1 stage once per battle",
+      "isNew": false,
+      "pokemon": [
+        "Greninja"
       ]
     },
     "Berserk": {
@@ -179,6 +189,9 @@
       "isNew": false,
       "pokemon": [
         "Metagross",
+        "Regirock",
+        "Regice",
+        "Registeel",
         "Dragapult",
         "Garganacl"
       ]
@@ -190,6 +203,22 @@
       "pokemon": [
         "Altaria",
         "Drampa"
+      ]
+    },
+    "Color Change": {
+      "name": "Color Change",
+      "effect": "This Pokémon’s type becomes the type of the last damaging move which hit it.",
+      "isNew": false,
+      "pokemon": [
+        "Kecleon"
+      ]
+    },
+    "Commander": {
+      "name": "Commander",
+      "effect": "Tatsugiri will go into Dondozo's mouth and be unable to be damaged from attacks. Dondozo can no longer switch out. Dondozo's stats all raise by 2 stages",
+      "isNew": false,
+      "pokemon": [
+        "Tatsugiri"
       ]
     },
     "Competitive": {
@@ -231,6 +260,14 @@
       "pokemon": [
         "Salazzle",
         "Glimmora"
+      ]
+    },
+    "Costar": {
+      "name": "Costar",
+      "effect": "When the Pokémon enters a battle, it copies an ally's stat changes.",
+      "isNew": false,
+      "pokemon": [
+        "Flamigo"
       ]
     },
     "Cud Chew": {
@@ -307,6 +344,22 @@
       "pokemon": [
         "Mimikyu",
         "Mimikyu-Busted"
+      ]
+    },
+    "Download": {
+      "name": "Download",
+      "effect": "Attack is increased when the foe’s Defense is lower than its Special Defense or increases Special Attack when the foe’s Special Defense is lower than its Defense.",
+      "isNew": false,
+      "pokemon": [
+        "Porygon-Z"
+      ]
+    },
+    "Dragon's Maw": {
+      "name": "Dragon's Maw",
+      "effect": "Increases the damage inflicted by Dragon-type moves by 50%",
+      "isNew": false,
+      "pokemon": [
+        "Regidrago"
       ]
     },
     "Dragonize": {
@@ -433,6 +486,7 @@
       "effect": "The opponent has a 30% chance of being induced with Burn when using an attack, that requires physical contact, against this Pokémon.",
       "isNew": false,
       "pokemon": [
+        "Heatran",
         "Chandelure",
         "Volcarona",
         "Talonflame"
@@ -449,6 +503,7 @@
         "Flareon",
         "Typhlosion",
         "Houndoom",
+        "Heatran",
         "Chandelure",
         "Armarouge",
         "Ceruledge"
@@ -546,6 +601,7 @@
         "Victreebel",
         "Snorlax",
         "Swalot",
+        "Grumpig",
         "Simisage",
         "Simisear",
         "Simipour",
@@ -712,6 +768,7 @@
       "isNew": false,
       "pokemon": [
         "Glalie",
+        "Regice",
         "Glaceon",
         "Vanilluxe",
         "Avalugg",
@@ -743,7 +800,8 @@
       "effect": "The Pokémon cannot be Poisoned while having this ability.",
       "isNew": false,
       "pokemon": [
-        "Snorlax"
+        "Snorlax",
+        "Zangoose"
       ]
     },
     "Imposter": {
@@ -759,6 +817,7 @@
       "effect": "The protections and stat boosts caused by the moves Substitute, Reflect, Light Screen and Safeguard by the opponent are ignored.",
       "isNew": false,
       "pokemon": [
+        "Seviper",
         "Spiritomb",
         "Whimsicott",
         "Chandelure",
@@ -865,7 +924,10 @@
         "Arcanine",
         "Absol",
         "Lucario",
-        "Gallade"
+        "Gallade",
+        "Cobalion",
+        "Terrakion",
+        "Virizion"
       ]
     },
     "Keen Eye": {
@@ -911,8 +973,13 @@
       "effect": "Damage dealing Ground-type moves have no effect on this Pokémon. Cannot be trapped by Arena Trap ability. Takes no damage from Spikes.",
       "isNew": false,
       "pokemon": [
+        "Flygon",
         "Chimecho",
         "Mega Chimecho",
+        "Latias",
+        "Mega Latias",
+        "Latios",
+        "Mega Latios",
         "Mega Garchomp Z",
         "Rotom",
         "Rotom-Fan",
@@ -921,6 +988,7 @@
         "Rotom-Mow",
         "Rotom-Wash",
         "Eelektross",
+        "Cryogonal",
         "Hydreigon",
         "Mega Delphox"
       ]
@@ -939,7 +1007,8 @@
       "isNew": false,
       "pokemon": [
         "Scizor",
-        "Metagross"
+        "Metagross",
+        "Registeel"
       ]
     },
     "Lightning Rod": {
@@ -1191,7 +1260,8 @@
         "Slowbro",
         "Slowking",
         "Mamoswine",
-        "Salazzle"
+        "Salazzle",
+        "Dondozo"
       ]
     },
     "Opportunist": {
@@ -1239,6 +1309,7 @@
         "Slowbro-Galar",
         "Slowking",
         "Slowking-Galar",
+        "Grumpig",
         "Avalugg",
         "Mudsdale",
         "Indeedee-F",
@@ -1332,7 +1403,8 @@
       "pokemon": [
         "Toxicroak",
         "Dragalge",
-        "Sneasler"
+        "Sneasler",
+        "Grafaiai"
       ]
     },
     "Prankster": {
@@ -1346,7 +1418,8 @@
         "Whimsicott",
         "Meowstic",
         "Klefki",
-        "Grimmsnarl"
+        "Grimmsnarl",
+        "Grafaiai"
       ]
     },
     "Pressure": {
@@ -1368,6 +1441,7 @@
       "effect": "Before the Pokémon uses a move, it becomes a pure Pokémon of that type. This only works once per switch in.",
       "isNew": false,
       "pokemon": [
+        "Kecleon",
         "Greninja",
         "Mega Greninja",
         "Meowscarada"
@@ -1614,7 +1688,8 @@
         "Mega Lopunny",
         "Pangoro",
         "Decidueye-Hisui",
-        "Sirfetch'd"
+        "Sirfetch'd",
+        "Flamigo"
       ]
     },
     "Screen Cleaner": {
@@ -1658,6 +1733,7 @@
       "isNew": false,
       "pokemon": [
         "Arbok",
+        "Seviper",
         "Scrafty",
         "Sandaconda"
       ]
@@ -1710,6 +1786,14 @@
       "pokemon": [
         "Mega Heracross",
         "Toucannon"
+      ]
+    },
+    "Slow Start": {
+      "name": "Slow Start",
+      "effect": "Attack and Speed is halved during the first five turns since sent out.",
+      "isNew": false,
+      "pokemon": [
+        "Regigigas"
       ]
     },
     "Slush Rush": {
@@ -1786,6 +1870,14 @@
         "Kommo-o"
       ]
     },
+    "Special Order": {
+      "name": "Special Order",
+      "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "isNew": true,
+      "pokemon": [
+        "Mega Tatsugiri"
+      ]
+    },
     "Speed Boost": {
       "name": "Speed Boost",
       "effect": "Speed increases by one stage at the end of each turn.",
@@ -1825,7 +1917,7 @@
     },
     "Stalwart": {
       "name": "Stalwart",
-      "effect": "Ignores the effects of opposing Pokémon's Abilities and moves that draw in moves.",
+      "effect": "Ignores the effects of opposing Pokémon's Abilities and moves that draw in moves. This includes ignoring the effects of the target's Substitute",
       "isNew": false,
       "pokemon": [
         "Mega Skarmory",
@@ -1900,6 +1992,14 @@
         "Hydrapple"
       ]
     },
+    "Storm Drain": {
+      "name": "Storm Drain",
+      "effect": "Water-type moves are drawn to this Pokémon. Water-type moves will do no damage and the Pokémon's SP ATK is raised one stage",
+      "isNew": false,
+      "pokemon": [
+        "Tatsugiri"
+      ]
+    },
     "Strong Jaw": {
       "name": "Strong Jaw",
       "effect": "Increases the power of biting moves by 50%",
@@ -1919,6 +2019,7 @@
         "Steelix",
         "Skarmory",
         "Aggron",
+        "Regirock",
         "Bastiodon",
         "Avalugg",
         "Avalugg-Hisui",
@@ -2033,7 +2134,8 @@
       "isNew": false,
       "pokemon": [
         "Pidgeot",
-        "Mr. Rime"
+        "Mr. Rime",
+        "Flamigo"
       ]
     },
     "Technician": {
@@ -2083,6 +2185,7 @@
         "Mega Venusaur",
         "Snorlax",
         "Azumarill",
+        "Grumpig",
         "Mamoswine",
         "Appletun"
       ]
@@ -2120,6 +2223,14 @@
         "Perrserker"
       ]
     },
+    "Toxic Boost": {
+      "name": "Toxic Boost",
+      "effect": "Attack stat increased by 50% when Poisoned. As of Pokémon Champions, this boost is an increase of 100%",
+      "isNew": false,
+      "pokemon": [
+        "Zangoose"
+      ]
+    },
     "Toxic Debris": {
       "name": "Toxic Debris",
       "effect": "Scatters poison spikes at the feet of the opposing team when the Pokémon takes damage from physical moves.",
@@ -2138,13 +2249,22 @@
         "Mega Meowstic"
       ]
     },
+    "Transistor": {
+      "name": "Transistor",
+      "effect": "Increases the damage inflicted by Electric-type moves by 30%",
+      "isNew": false,
+      "pokemon": [
+        "Regieleki"
+      ]
+    },
     "Unaware": {
       "name": "Unaware",
       "effect": "Foe’s stat modifications are ignored.",
       "isNew": false,
       "pokemon": [
         "Clefable",
-        "Skeledirge"
+        "Skeledirge",
+        "Dondozo"
       ]
     },
     "Unburden": {
@@ -2157,7 +2277,8 @@
         "Slurpuff",
         "Hawlucha",
         "Thievul",
-        "Sneasler"
+        "Sneasler",
+        "Grafaiai"
       ]
     },
     "Unnerve": {
@@ -2224,6 +2345,22 @@
       "isNew": false,
       "pokemon": [
         "Araquanid"
+      ]
+    },
+    "Water Compaction": {
+      "name": "Water Compaction",
+      "effect": "Increases Defense by 2 stages every time it is hit by a Water-type move",
+      "isNew": false,
+      "pokemon": [
+        "Mega Heatran"
+      ]
+    },
+    "Water Veil": {
+      "name": "Water Veil",
+      "effect": "This Pokémon cannot be Burned while having this ability.",
+      "isNew": false,
+      "pokemon": [
+        "Dondozo"
       ]
     },
     "Weak Armor": {

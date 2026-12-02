@@ -5,7 +5,7 @@ up-to-date data for competitive **Pokémon Champions**. Hook it up to Claude (or
 client) and you can ask things like:
 
 > *"Does my Choice Band Mega Staraptor OHKO Garchomp?"*
-> *"Is Sneasler legal in Regulation M-C, and who else can run Fake Out there?"*
+> *"Is Sneasler legal in Regulation M-D, and who else can run Fake Out there?"*
 > *"What Fairy moves are usable this format?"*
 
 It covers damage calculation, type matchups, Pokédex and item lookups, move search, and
@@ -94,9 +94,9 @@ plan, or one connector on Free) or as a remote MCP server in Cursor. Config live
 | `get_item` | Effect, how-to-obtain, and category (Hold Item / Mega Stone / Berry) for a held item, e.g. `Choice Scarf`, `Garchompite`, `Lum Berry`. Pass a `regulation` id to also check legality. |
 | `list_items` | Browse the held-item catalog, optionally filtered by `category` or a `nameContains` substring (held-only by default; `includeNonHeld` adds tickets). Pass a `regulation` id to mark which items are legal. |
 | `check_legality` | Whether a Pokémon — and optionally listed moves and/or held `items` — is legal in a regulation. |
-| `find_pokemon_by_move` | "Who can run Fake Out in M-C?" — every Pokémon legal in a regulation that can learn a given move, with the move's type/category/base power. Name-tolerant (`willowisp` → Will-O-Wisp). Defaults to `m-c`. |
-| `list_legal_moves` | The pool of moves usable in a regulation (everything learnable by at least one legal Pokémon), each with type, category, base power, and how many Pokémon learn it. Filter by `type`, `category`, or a `nameContains` substring. Defaults to `m-c`. |
-| `list_legal_pokemon` | The regulation's legal roster, every form as its own entry (Megas, regional forms, Rotom-Wash, …), each with its dex number, typing, base stats, and abilities. Filter by `type` (e.g. `Dragon`) or a `nameContains` substring. The complement to `list_legal_moves`. Defaults to `m-c`. |
+| `find_pokemon_by_move` | "Who can run Fake Out in M-D?" — every Pokémon legal in a regulation that can learn a given move, with the move's type/category/base power. Name-tolerant (`willowisp` → Will-O-Wisp). Defaults to `m-d`. |
+| `list_legal_moves` | The pool of moves usable in a regulation (everything learnable by at least one legal Pokémon), each with type, category, base power, and how many Pokémon learn it. Filter by `type`, `category`, or a `nameContains` substring. Defaults to `m-d`. |
+| `list_legal_pokemon` | The regulation's legal roster, every form as its own entry (Megas, regional forms, Rotom-Wash, …), each with its dex number, typing, base stats, and abilities. Filter by `type` (e.g. `Dragon`) or a `nameContains` substring. The complement to `list_legal_moves`. Defaults to `m-d`. |
 | `get_move` | A move as it works in Champions: type, category, power, accuracy, PP, the in-game description, target and flags (contact, slicing, …), plus **what Champions changed from Scarlet/Violet** (`Base power 80 -> 85`) and the changed status rules for what it inflicts (paralysis is 12.5% in Champions). |
 | `get_ability` | An ability's Champions description, whether it's new in Champions (Mega Sol, Aura Guard, …), and which Pokémon can have it — optionally only those legal in a regulation. |
 | `list_regulations` | Which regulations are available locally, with each one's metadata and counts. |
@@ -108,14 +108,19 @@ in their output rather than hiding:
 
 - **There are no per-move bans.** A move is "legal" if a legal Pokémon can learn it, so
   `list_legal_moves` is really the pool of learnable moves — and a move with no legal learners
-  (e.g. Spore in M-C) shows up as unusable.
+  (e.g. Spore in M-D) shows up as unusable.
 - **Forms follow the base species.** Every form — Megas, regional forms (Alolan Ninetales),
   Rotom-Wash, Indeedee-F, … — is legal when its species is, unless that specific form is
   separately excluded: M-B dropped Mega Garchomp Z and Mega Lucario Z, both of which M-C
-  enables. M-C excludes none. Each form has its own typing, stats, abilities and learnset.
-- **The current regulation is `m-c`** (Sept 9 – Dec 2, 2026), and it's the default for every
-  regulation-scoped tool. Earlier regulations stay queryable by passing their id (`m-b`); their
-  files are frozen snapshots of what was legal then.
+  enables. M-C and M-D exclude none. Each form has its own typing, stats, abilities and learnset.
+- **The current regulation is `m-d`** (Dec 2, 2026 – Mar 3, 2027), and it's the default for every
+  regulation-scoped tool. Earlier regulations stay queryable by passing their id (`m-b`, `m-c`);
+  their files are frozen snapshots of what was legal then.
+- **The engine lags the game.** @smogon/calc 0.12 predates M-D, so its Champions data lacks
+  the M-D additions (Heatran, Tatsugiri, the Regis, …) and their signature moves (Magma Storm,
+  Order Up, Crush Grip, …). Calcs still work: the species come from the Champions dex, and the
+  moves from their Scarlet/Violet mechanics with Champions' type, category and power. The output
+  notes when either fallback was used.
 - **Type matchups are never left to be worked out by hand.** `get_pokemon` returns the whole
   defensive table (all 18 types), and `calculate_damage` reports the multiplier the engine
   actually used — so it reflects retypes (Aerilate's Flying Double-Edge, Weather Ball in sun)
@@ -135,13 +140,13 @@ The server only ever reads its data files; the scrapers below are run by hand wh
 changes. They pull from [Serebii](https://www.serebii.net/pokedex-champions/).
 
 ```bash
-npm run scrape -- m-c      # regulation legality (roster + bans + legal items)
+npm run scrape -- m-d      # regulation legality (roster + bans + legal items)
 npm run scrape:items       # held-item catalog (effects, locations, categories)
 npm run scrape:dex         # per-Pokémon stats, typing, abilities, learnsets + ability text
 npm run scrape:moves       # move numbers + descriptions, changes from Scarlet/Violet
 ```
 
-Pass a different id to the first one for future regulations (`npm run scrape -- m-d`). The
+Pass a different id to the first one for future regulations (`npm run scrape -- m-e`). The
 scrapers are deliberately forgiving — if a page changes shape they warn and write what they
 found instead of crashing.
 

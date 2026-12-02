@@ -33,6 +33,7 @@ import movesData from '../data/champions-moves.json' with { type: 'json' };
 import abilitiesData from '../data/champions-abilities.json' with { type: 'json' };
 import mbRegulation from '../regulations/m-b.json' with { type: 'json' };
 import mcRegulation from '../regulations/m-c.json' with { type: 'json' };
+import mdRegulation from '../regulations/m-d.json' with { type: 'json' };
 
 // Inject once, at module load (module scope persists across requests on a warm isolate).
 provideDexData(dexData);
@@ -41,6 +42,7 @@ provideMovesData(movesData);
 provideAbilitiesData(abilitiesData);
 provideRegulationData('m-b', mbRegulation);
 provideRegulationData('m-c', mcRegulation);
+provideRegulationData('m-d', mdRegulation);
 
 // CORS so browser-based MCP clients can connect. The data is public, so `*` is fine.
 const CORS_HEADERS: Record<string, string> = {
